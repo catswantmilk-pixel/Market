@@ -326,8 +326,8 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(27,27,38,.82);backd
 .tcard .ic svg{width:22px;height:22px}
 .tcard h3{font-size:19px;margin-bottom:10px}
 .tcard p{color:var(--muted);font-size:15px}
-.tcard .ex{margin-top:20px;display:flex;gap:10px;font-size:13px}
-.tcard .ex span{flex:1;border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center}
+.tcard .ex{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;font-size:13px}
+.tcard .ex span{flex:1 1 calc(50% - 5px);border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center}
 .tcard .ex b{display:block;font-size:18px}
 .tcard .ex small{color:var(--muted)}
 
@@ -677,7 +677,7 @@ footer a:hover{color:#fff}
     </div>
     <div class="feat">
       <div class="feat-tabs" role="tablist">
-        <button class="ftab on" data-p="0" role="tab"><span class="t"><i>01</i>Поисковый спрос</span><p>Сколько раз в месяц люди ищут темы вашей ниши в Google и Bing, как меняется интерес и чем этот год отличается от прошлого.</p><span class="prog"></span></button>
+        <button class="ftab on" data-p="0" role="tab"><span class="t"><i>01</i>Поисковый спрос</span><p>Сколько раз в месяц люди ищут темы вашей ниши в Google, Bing и Яндексе, как меняется интерес и чем этот год отличается от прошлого.</p><span class="prog"></span></button>
         <button class="ftab" data-p="1" role="tab"><span class="t"><i>02</i>Темы спроса</span><p>Тысячи запросов объединены в темы. Видно, какие потребности формируют спрос и какую долю занимает каждая. Это помогает выбрать приоритеты для продукта и маркетинга.</p><span class="prog"></span></button>
         <button class="ftab" data-p="2" role="tab"><span class="t"><i>03</i>Новые и растущие запросы</span><p>Какие запросы набирают популярность, какие теряют ее и что появилось впервые. Так проще раньше заметить смену интересов аудитории.</p><span class="prog"></span></button>
         <button class="ftab" data-p="3" role="tab"><span class="t"><i>04</i>Анализ конкурентов</span><p>Кто работает в нише, насколько компании заметны в поиске, как их оценивают покупатели и насколько они активны в соцсетях.</p><span class="prog"></span></button>
@@ -882,7 +882,7 @@ footer a:hover{color:#fff}
         <div class="ic"><svg><use href="#i-s"/></svg></div>
         <h3>Происхождение данных</h3>
         <p>Рядом с ключевыми метриками есть пояснение, откуда получены цифры. Их можно проверить, прежде чем показывать команде.</p>
-        <div class="ex"><span><b>Google</b><small>поиск</small></span><span><b>Bing</b><small>поиск</small></span></div>
+        <div class="ex"><span><b>Google</b><small>поиск</small></span><span><b>Bing</b><small>поиск</small></span><span><b>Яндекс</b><small>поиск</small></span></div>
       </div>
       <div class="tcard rv">
         <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v5M12 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
@@ -1027,7 +1027,7 @@ footer a:hover{color:#fff}
     cur=i;const x=niches[i];
     [...list.children].forEach((r,j)=>r.classList.toggle('on',j===i));
     document.getElementById('dTitle').textContent=tr(x.n);
-    document.getElementById('dGeo').textContent=tr(x.g)+' · Google, Bing';
+    document.getElementById('dGeo').textContent=tr(x.g)+' · Google, Bing, Яндекс';
     countTo(document.getElementById('kVol'),x.vol);
     const d=document.getElementById('kVolD');d.textContent=x.d+L(' YoY',' за год');d.className=x.neg?'down':'up';
     document.getElementById('kTop').textContent=x.t;
